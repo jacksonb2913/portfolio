@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Mini Bish Bot: Bishop Jackson’s low-cost quadruped, custom 5010 cycloidal actuators, printed leg mechanism, and closed-loop motor control.">
+  <title>Mini Bish Bot — Bishop Jackson</title>
+  <link rel="icon" href="../../assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="../../assets/favicon-32.png?v=2" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../script.js" defer></script>
+</head>
+<body class="detail-page actuator-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header detail-header" data-header>
+    <a class="brand" href="../../"><span class="brand-mark">BJ</span><span class="brand-text">Bishop Jackson</span></a>
+    <nav class="site-nav" aria-label="Primary navigation"><a href="../../about/">About me</a><a href="../../#research">Research</a><a href="../../#engineering">Engineering</a><a href="../../#experience">Experience &amp; HRI</a><a class="nav-resume" href="../../assets/Bishop-Jackson-Resume.pdf">Résumé ↗</a></nav>
+  </header>
+  <main class="detail-main" id="main">
+    <section class="detail-hero actuator-intro">
+      <a class="detail-back" href="../../#in-progress">← Back to current projects</a>
+      <p class="detail-eyebrow">Personal quadruped · In progress · November 2026</p>
+      <div class="detail-intro"><h1>Mini Bish Bot</h1><p class="detail-summary">I’m building a low-cost robot dog around custom cycloidal actuators and a printed leg mechanism. My work connects mechanical design, fabrication, wiring, and closed-loop motor control.</p></div>
+      <div class="detail-meta"><div><span>Motor</span><strong>5010 brushless drone motor</strong></div><div><span>Reduction</span><strong>20:1 cycloidal design</strong></div><div><span>Control</span><strong>Pico + SimpleFOC</strong></div></div>
+      <nav class="case-jumps" aria-label="On this page"><a href="#actuators">Actuator design ↓</a><a href="#controls">Control &amp; testing ↓</a><a href="#linkage">Printed leg linkage ↓</a></nav>
+    </section>
+
+    <section class="case-section actuator-design" id="actuators" aria-labelledby="actuator-title">
+      <div class="actuator-section-heading"><div><p class="section-label"><span>01</span> Mechanical design</p><h2 id="actuator-title">From CAD<br>to a moving joint.</h2></div><p>I designed the actuator around a 5010 motor, paired cycloidal discs, an output bearing, and printed housings. I’m refining bearing fits, disc flatness, stack clamping, and pin retention for smooth, backdrivable motion and repeatable assembly.</p></div>
+      <div class="actuator-feature-grid">
+        <figure><video controls muted playsinline preload="metadata" poster="../../assets/robot-dog/joint-motion-poster.jpg" aria-label="My assembled cycloidal actuator cycling a printed lever on the test bench"><source src="../../assets/robot-dog/joint-motion.mp4" type="video/mp4"><a href="../../assets/robot-dog/joint-motion.mp4">Watch the actuator bench test</a></video><figcaption><strong>On the bench</strong>The assembled actuator driving a printed lever.</figcaption></figure>
+        <figure class="actuator-cad-image"><a href="../../assets/robot-dog/actuator-assembled.jpg" target="_blank" rel="noreferrer"><img src="../../assets/robot-dog/actuator-assembled.jpg" alt="My assembled cycloidal actuator CAD with output bearing and mounting flanges" width="1264" height="1154"></a><figcaption><strong>The assembly</strong>Motor, reduction, bearing support, and mounting interfaces in one compact package.</figcaption></figure>
+      </div>
+      <div class="actuator-cad-grid">
+        <figure><a href="../../assets/robot-dog/actuator-exploded.jpg" target="_blank" rel="noreferrer"><img src="../../assets/robot-dog/actuator-exploded.jpg" alt="Exploded CAD view of my paired cycloidal discs, eccentric, output pins, motor and encoder" loading="lazy" width="722" height="1280"></a><figcaption><strong>Exploded view</strong>The paired discs, eccentric, output pins, and motor stack.</figcaption></figure>
+        <figure><a href="../../assets/robot-dog/actuator-section.jpg" target="_blank" rel="noreferrer"><img src="../../assets/robot-dog/actuator-section.jpg" alt="Section view showing bearing support, the motor rotor, cycloidal reduction and encoder packaging" loading="lazy" width="1230" height="1014"></a><figcaption><strong>Inside the joint</strong>Bearing support and encoder packaging, designed alongside the printed structure.</figcaption></figure>
+      </div>
+      <p class="actuator-design-note">DFM drives the details: print orientation, part fit, fastener access, and assembly order. The goal is an affordable joint built from drone motors, printed parts, and inexpensive drivers.</p>
+    </section>
+
+    <section class="case-section actuator-controls" id="controls" aria-labelledby="controls-title">
+      <div class="actuator-section-heading"><div><p class="section-label"><span>02</span> Mechatronics</p><h2 id="controls-title">Command.<br>Measure. Refine.</h2></div><p>I’m developing position and velocity control with a Raspberry Pi Pico, MT6701 magnetic feedback, and SimpleFOC drivers. My Python interface runs motion sequences and logs encoder response and drive effort. Joint wiring and CAN bus integration connect this work to the full robot.</p></div>
+      <figure class="actuator-tracking"><a href="../../assets/robot-dog/bench-tracking.svg" target="_blank" rel="noreferrer" aria-label="Enlarge the recorded setpoint and encoder response plots"><img src="../../assets/robot-dog/bench-tracking.svg" alt="Recorded bench plots compare position and speed setpoints with encoder response, alongside drive voltage over an 18-second motion sequence" width="1000" height="800" loading="lazy"></a><figcaption>Setpoints, encoder response, and drive effort from a recorded bench test.</figcaption></figure>
+      <details class="actuator-extra"><summary>More bench footage &amp; wiring</summary><div class="actuator-test-grid">
+        <figure><video controls muted playsinline preload="none" poster="../../assets/robot-dog/motor-bench-poster.jpg"><source src="../../assets/robot-dog/motor-bench.mp4" type="video/mp4"></video><figcaption><strong>Motor &amp; driver</strong>Testing the 5010 motor with the low-cost control hardware.</figcaption></figure>
+        <figure><video controls muted playsinline preload="none" poster="../../assets/robot-dog/control-bench-poster.jpg"><source src="../../assets/robot-dog/control-bench.mp4" type="video/mp4"></video><figcaption><strong>The test setup</strong>Live control plots, motor operation, and the bench supply.</figcaption></figure>
+      </div><div class="actuator-wiring-grid">
+        <figure><img src="../../assets/robot-dog/controller-wiring.jpg" alt="Pico and motor-driver wiring on the actuator test bench" loading="lazy"><figcaption>Controller and driver wiring.</figcaption></figure>
+        <figure><img src="../../assets/robot-dog/encoder-wiring.jpg" alt="Close-up of encoder signal wiring and the actuator interface" loading="lazy"><figcaption>Feedback wiring and joint interfaces.</figcaption></figure>
+        <figure><img src="../../assets/robot-dog/prototype-detail.jpg" alt="Printed actuator prototype and wiring during assembly" loading="lazy"><figcaption>Printed parts and assembly details.</figcaption></figure>
+      </div></details>
+    </section>
+
+    <section class="case-section actuator-linkage" id="linkage" aria-labelledby="linkage-title">
+      <div class="actuator-section-heading"><div><p class="section-label"><span>03</span> My leg mechanism</p><h2 id="linkage-title">Four printed members.<br>Motors at the hip.</h2></div><p>The latest design uses a thigh, a lower leg with an integral knee lever, a motor crank, and a 100 mm connecting link. Two leg actuators share a rotating box; an inline hip actuator swings the assembly sideways.</p></div>
+      <figure class="actuator-linkage-video"><video controls autoplay muted loop playsinline preload="metadata" data-kinematic-animation poster="../../assets/robot-dog/printed-linkage-focus-poster.jpg" aria-label="Animation of my latest printed four-member leg linkage and inline hip carriage"><source src="../../assets/robot-dog/printed-linkage-focus.mp4" type="video/mp4"></video><figcaption>170 mm thigh · 180 mm lower leg · 100 mm connecting link · 82 mm actuator spacing.</figcaption></figure>
+      <details class="actuator-extra"><summary>View the dimensioned linkage</summary><img class="actuator-dimensions" src="../../assets/robot-dog/printed-linkage-dimensions.jpg" alt="Dimensioned linkage showing 170 mm thigh, 180 mm lower leg, 100 mm connecting link, 38 mm motor crank, 35 mm knee lever, and 82 mm actuator spacing" loading="lazy"></details>
+    </section>
+
+    <section class="case-section actuator-next"><div><h2>Built through iteration.</h2><p>I began by tearing down a robot from the previous year, then used that experience to develop my own actuators, printed parts, and joint interfaces.</p></div><div><h3>Next</h3><p>Loaded actuator and leg testing, full quadruped integration, and simulation-to-real locomotion work with NVIDIA Isaac Sim and Jetson Nano onboard compute.</p></div></section>
+    <nav class="detail-next" aria-label="Project navigation"><a href="../../#engineering">All engineering projects</a><a href="../212-robot/">Next: 2.12 Kitchen Robot →</a></nav>
+  </main>
+</body>
+</html>

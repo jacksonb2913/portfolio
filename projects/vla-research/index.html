@@ -1,1 +1,94 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Bishop Jackson's VLA manipulation research at MIT FutureTech and CSAIL."><title>VLA Manipulation Research — Bishop Jackson</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../styles.css"><script src="../../script.js" defer></script></head><body class="detail-page"><header class="site-header detail-header" data-header><a class="brand" href="../../"><span class="brand-mark">BJ</span><span class="brand-text">Bishop Jackson</span></a><nav class="site-nav"><a href="../../#engineering">Engineering</a><a href="../../#outreach">Outreach</a><a class="nav-resume" href="../../assets/Bishop-Jackson-Resume.pdf">Résumé ↗</a></nav></header><main class="detail-main"><section class="detail-hero"><a class="detail-back" href="../../#outreach">← Back to outreach</a><p class="detail-eyebrow">MIT FutureTech · MIT CSAIL</p><div class="detail-intro"><h1>VLA Manipulation Research</h1><p class="detail-summary">An end-to-end MolmoAct2 scaling and evaluation pipeline for Franka manipulation, spanning data generation, fine-tuning, custom tasks, and policy evaluation.</p></div><div class="detail-meta"><div><span>Demonstrations</span><strong>946 / 946 successful</strong></div><div><span>Evaluation</span><strong>12 checkpoints</strong></div><div><span>Trials</span><strong>240 rollouts</strong></div></div></section><section class="detail-media-section"><div class="detail-media-grid"><div class="media-placeholder"><div class="media-placeholder-inner"><strong>Franka task reel</strong><span>Primary VLA video slot</span></div></div><div class="detail-stack"><div class="media-placeholder small"><div class="media-placeholder-inner"><strong>Peg-in-hole task</strong><span>Video slot</span></div></div><div class="media-placeholder small"><div class="media-placeholder-inner"><strong>Evaluation view</strong><span>Video or figure slot</span></div></div></div></div></section><section class="detail-story"><h2>Measure what<br>scaling changes.</h2><div><p>I built the research pipeline in MolmoSpaces and MuJoCo with LeRobot and MolmoAct2 VLA policies. Custom peg-in-hole tasks enabled controlled evaluation across task precision and data volume.</p><p>The pipeline connected successful expert demonstrations, LoRA fine-tuning, and rollout evaluation into one repeatable workflow.</p><div class="detail-facts"><div><strong>MuJoCo</strong><span>Simulation</span></div><div><strong>LeRobot</strong><span>Data and policy tooling</span></div><div><strong>LoRA</strong><span>Fine-tuning</span></div></div></div></section><nav class="detail-next"><a href="../../#outreach">All outreach projects</a><a href="../rai-dancing-robots/">Next: Dancing Robots →</a></nav></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Bishop Jackson’s custom MuJoCo manipulation environment, MolmoSpaces VLA evaluation research, and TextileBench benchmark design.">
+  <title>VLA Research &amp; TextileBench — Bishop Jackson</title>
+  <link rel="icon" href="../../assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="../../assets/favicon-32.png?v=2" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../script.js" defer></script>
+</head>
+<body class="detail-page research-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header detail-header" data-header>
+    <a class="brand" href="../../"><span class="brand-mark">BJ</span><span class="brand-text">Bishop Jackson</span></a>
+    <nav class="site-nav" aria-label="Primary navigation"><a href="../../about/">About me</a><a href="../../#research">Research &amp; experience</a><a href="../../#engineering">Projects</a><a href="../../#skills">Skills</a><a class="nav-resume" href="../../assets/Bishop-Jackson-Resume.pdf">Résumé ↗</a></nav>
+  </header>
+  <main class="detail-main" id="main">
+    <section class="detail-hero research-intro">
+      <a class="detail-back" href="../../#research">← Back to research &amp; experience</a>
+      <p class="detail-eyebrow">MIT FutureTech / CSAIL · Summer 2026–Present</p>
+      <div class="detail-intro">
+        <h1>VLA Manipulation Research</h1>
+        <p class="detail-summary">I design custom simulation tasks and build the data, training, and evaluation pipelines to study how vision-language-action models learn manipulation.</p>
+      </div>
+      <div class="detail-meta">
+        <div><span>Task complexity</span><strong>4 peg-to-hole clearances</strong></div>
+        <div><span>Training &amp; evaluation</span><strong>20 model configurations</strong></div>
+        <div><span>Completed evaluation</span><strong>4,700 episodes</strong></div>
+      </div>
+      <nav class="case-jumps" aria-label="On this page"><a href="#simulation">Custom simulation ↓</a><a href="#results">Results ↓</a><a href="#textilebench">TextileBench ↓</a></nav>
+    </section>
+
+    <section class="research-simulation research-comparison-section case-section" id="simulation" aria-labelledby="simulation-title">
+      <div class="research-comparison-intro">
+        <div><p class="section-label"><span>01</span> My work</p><h2 id="simulation-title">From expert motion<br>to learned behavior.</h2></div>
+        <div>
+          <p>I designed this custom peg-in-hole environment in MuJoCo for MolmoSpaces evaluation with a Franka arm. <strong>Peg-to-hole tolerance defines task complexity:</strong> tighter clearance demands more precise placement.</p>
+          <p>I connected expert data generation, LeRobot datasets, MolmoAct2 LoRA fine-tuning, and rollout scoring to compare 2.5, 5, 10, and 20 mm diametrical clearances across five training budgets.</p>
+        </div>
+      </div>
+      <figure class="research-video">
+        <video controls playsinline preload="metadata" poster="../../assets/vla/expert-vs-trained-10mm-poster.jpg" aria-label="Side-by-side shoulder-camera comparison of an expert demonstration and a successful 10 mm MolmoAct2 model rollout">
+          <source src="../../assets/vla/expert-vs-trained-10mm.mp4" type="video/mp4">
+          <a href="../../assets/vla/expert-vs-trained-10mm.mp4">Watch the expert and trained model comparison</a>
+        </video>
+        <figcaption>Expert demonstration (left) and a successful MolmoAct2 rollout trained on 1,000 demonstrations (right). Both use my custom 10 mm task. Separate trials, shown at original playback speed.</figcaption>
+      </figure>
+    </section>
+
+    <section class="research-results case-section" id="results" aria-labelledby="results-title">
+      <div class="research-results-heading">
+        <div><p class="section-label"><span>02</span> Results · October 2026</p><h2 id="results-title">Learning across<br>task complexity.</h2></div>
+        <div class="research-result-callout"><strong>44.0%</strong><p>final placement success at 20 mm clearance with 1,000 training demonstrations.<span>110 successful placements / 250 evaluation episodes</span></p></div>
+      </div>
+      <div class="research-charts">
+        <figure>
+          <h3>How training data changes placement success</h3>
+          <a class="research-chart-image" href="../../assets/vla/success-by-training-data.svg" target="_blank" rel="noreferrer" aria-label="Open full-size placement success graph"><img src="../../assets/vla/success-by-training-data.svg" alt="Final placement success across 10, 30, 100, 300 and 1,000 demonstrations for four peg-to-hole clearances. At 1,000 demonstrations: 2.5 mm reaches 16.8%, 5 mm 20.0%, 10 mm 27.2%, and 20 mm 44.0%." width="900" height="520" loading="lazy"></a>
+          <figcaption>Five training budgets, from 10 to 1,000 demonstrations. Rates use 94 complete runs totaling 4,700 evaluation episodes. Click the graph to enlarge.</figcaption>
+        </figure>
+        <figure>
+          <h3>Task complexity: tighter clearance, greater precision</h3>
+          <a class="research-chart-image" href="../../assets/vla/success-by-clearance.svg" target="_blank" rel="noreferrer" aria-label="Open full-size success by peg tolerance graph"><img src="../../assets/vla/success-by-clearance.svg" alt="At 1,000 training demonstrations, pickup and final placement success are 54.4% and 16.8% at 2.5 mm, 70.8% and 20.0% at 5 mm, 74.8% and 27.2% at 10 mm, and 66.4% and 44.0% at 20 mm clearance." width="900" height="520" loading="lazy"></a>
+          <figcaption>Pickup and final placement at 1,000 training demonstrations. Each clearance uses the same five evaluation seeds and 250 episodes.</figcaption>
+        </figure>
+      </div>
+      <a class="case-text-link research-data-link" href="../../assets/vla/results-summary.csv" download>Download results summary ↗</a>
+    </section>
+
+    <section class="textilebench-section case-section" id="textilebench" aria-labelledby="textilebench-title">
+      <div class="textilebench-copy">
+        <p class="section-label"><span>03</span> TextileBench · In development</p>
+        <h2 id="textilebench-title">Benchmarking robots<br>on textile work.</h2>
+        <p>I designed TextileBench: 20 tasks for bimanual textile and garment manipulation with two YAM arms. The tasks test perception, instruction following, and coordination through activities such as fabric sorting, seam guidance, folding, and garment handling.</p>
+        <p>Each task includes a randomized setup and measurable scoring criteria. Our team advanced to the <strong>final stage of RoboCurve’s open-source benchmarking program</strong>; task simulations are in development.</p>
+      </div>
+      <a class="research-document" href="../../assets/vla/TextileBench-Proposal.pdf" target="_blank" rel="noreferrer" aria-label="Read the 23-page TextileBench proposal PDF">
+        <span class="document-format">Research proposal · PDF</span>
+        <strong>TextileBench</strong>
+        <p>A benchmark for bimanual textile and garment manipulation</p>
+        <span class="document-count">20 task designs · 23 pages</span>
+        <span class="document-open">Read the proposal ↗</span>
+      </a>
+    </section>
+    <nav class="detail-next" aria-label="Project navigation"><a href="../../#research">All research &amp; experience</a><a href="../2009-masonry-bot/">Next: 2.009 Masonry Robot →</a></nav>
+  </main>
+</body>
+</html>

@@ -58,3 +58,10 @@ if (navLinks.length) {
 document.querySelectorAll("[data-year]").forEach((year) => {
   year.textContent = new Date().getFullYear();
 });
+
+if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.querySelectorAll("video[data-kinematic-animation]").forEach((video) => {
+    video.removeAttribute("autoplay");
+    video.pause();
+  });
+}
