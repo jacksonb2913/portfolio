@@ -350,6 +350,12 @@
 .mortar-development{margin-top:36px}
 .mortar-development .masonry-pair{padding-bottom:24px}
 .mortar-product-sheet{display:inline-block;margin-top:28px;color:#294f63;text-underline-offset:5px;font-weight:600}
+.mortar-payload{padding-top:48px;padding-bottom:48px}
+.mortar-payload-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.mortar-payload-grid img{height:390px;object-fit:contain;padding:16px;background:#fff;border:1px solid var(--line)}
+.mortar-build-gallery{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px}
+.mortar-build-gallery video,.mortar-build-gallery img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#17242b}
+@media(max-width:760px){.mortar-payload{padding-top:40px;padding-bottom:40px}.mortar-payload-grid,.mortar-build-gallery{grid-template-columns:1fr;gap:28px}.mortar-payload-grid img{height:380px}}
 @media(max-width:1040px){.mortar-product{gap:32px}.mortar-heading{grid-template-columns:1fr;gap:24px}.mortar-product-photo img{height:460px}.mortar-software-features{grid-template-columns:1fr;gap:22px}}
 @media(max-width:760px){.mortar-product,.mortar-integration-grid{grid-template-columns:1fr;gap:28px}.mortar-product-photo img{height:auto;max-height:520px;object-fit:contain}.mortar-product{padding-bottom:40px}.mortar-launch,.mortar-interface,.mortar-integration{padding-top:40px;padding-bottom:40px}.mortar-rig-photo img{height:380px}.mortar-ui-figure{padding:8px}.mortar-demo figcaption{display:block}.mortar-demo figcaption span{display:block;margin-bottom:6px}}
 .mortar-final-page .mortar-product-photo img{height:auto;max-height:720px;object-fit:contain}
