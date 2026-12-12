@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Bishop Jackson's mechatronics, system architecture, CAD, and solenoid tapper work on MORTAR, MIT 2.009 Blue Team's masonry inspection robot.">
-  <title>Bishop Jackson | MIT Mechanical Engineer — MORTAR | Masonry Inspection Robot</title>
+  <meta name="description" content="MORTAR, MIT 2.009 Blue Team's masonry inspection system. Bishop Jackson developed the inspection UI, distributed controls, electronics integration, and solenoid tapper prototype.">
+  <title>Bishop Jackson | MIT Mechanical Engineer — MORTAR | Masonry Inspection System</title>
   <link rel="icon" href="../../assets/favicon.svg?v=2" type="image/svg+xml">
   <link rel="icon" href="../../assets/favicon-32.png?v=2" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
@@ -14,106 +14,102 @@
   <link rel="stylesheet" href="../../styles.css">
   <script src="../../script.js" defer></script>
 </head>
-<body class="detail-page masonry-page">
+<body class="detail-page masonry-page mortar-final-page">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header detail-header" data-header>
     <a class="brand" href="../../"><span class="brand-mark">BJ</span><span class="brand-text">Bishop Jackson</span></a>
     <nav class="site-nav" aria-label="Primary navigation"><a href="../../about/">About me</a><a href="../../#research">Research</a><a href="../../#engineering">Engineering</a><a href="../../#experience">Experience &amp; HRI</a><a class="nav-resume" href="../../assets/Bishop-Jackson-Resume.pdf">Résumé ↗</a></nav>
   </header>
   <main class="detail-main" id="main">
-    <section class="detail-hero masonry-intro">
-      <a class="detail-back" href="../../#in-progress">← Back to current projects</a>
+    <section class="detail-hero masonry-intro mortar-final-intro">
+      <a class="detail-back" href="../../#engineering">Back to engineering</a>
       <p class="detail-eyebrow">MIT 2.009 · Blue Team · Fall 2026</p>
       <div class="detail-intro">
-        <h1>MORTAR |<br>Masonry Inspection Robot</h1>
-        <p class="detail-summary">MORTAR is our team’s suspended robot for visual and tapping inspection of building façades, aiming to reduce setup time, cost, and risk for inspectors. I developed the mechatronics architecture and originated the solenoid tapper concept.</p>
+        <h1>MORTAR |<br>Masonry Inspection System</h1>
+        <p class="detail-summary">MORTAR is our team's semi-autonomous façade inspector: it brings visual inspection, acoustic tapping, and mapped observations together so inspectors can focus on the areas that matter. I developed the inspection software and integrated the controls, electronics, and tapping hardware.</p>
       </div>
-      <div class="ongoing-status"><span class="progress-badge">In progress</span><p>Mechatronics · CAD &amp; DFM · Acoustic inspection <span>Updated November 2026</span></p></div>
-    </section>
-
-    <section class="case-section masonry-system" aria-labelledby="system-title">
-      <div class="masonry-section-heading">
-        <div><p class="section-label">The complete system</p><h2 id="system-title">Inspect the façade<br>from the rooftop.</h2></div>
-        <p>A rooftop outrigger positions the suspended payload along the wall. Live video supports close-up visual inspection, while a solenoid tapper and audio capture provide sounding information. Encoder-based positioning links observations to locations for the inspector to flag.</p>
-      </div>
-      <div class="masonry-system-goals" aria-label="Project goals">
-        <div><strong>Less setup time</strong><span>Simplify deployment and repositioning.</span></div>
-        <div><strong>Lower inspection cost</strong><span>Reduce reliance on extensive access equipment.</span></div>
-        <div><strong>Safer inspector access</strong><span>Operate from the roof instead of alongside the façade.</span></div>
-      </div>
-      <div class="masonry-system-views">
-        <figure><a href="../../assets/masonry-bot/whole-system-side.jpg"><img src="../../assets/masonry-bot/whole-system-side.jpg" alt="Side-view team CAD showing the rooftop outrigger, winch, suspension cable route, and inspection payload against the façade" width="1084" height="890"></a><figcaption><strong>Rooftop support &amp; suspended payload</strong>Whole-system side view from Architecture Review.</figcaption></figure>
-        <figure><a href="../../assets/masonry-bot/whole-system-perspective.jpg"><img src="../../assets/masonry-bot/whole-system-perspective.jpg" alt="Perspective team CAD of the complete MORTAR system, including rooftop rails and outrigger with the payload hanging over the wall" width="848" height="956"></a><figcaption><strong>The complete inspection concept</strong>Team CAD showing the rail, outrigger, and wall-contact robot.</figcaption></figure>
+      <div class="detail-meta">
+        <div><span>My role</span><strong>Controls, electronics &amp; software integration</strong></div>
+        <div><span>Product</span><strong>Visual + acoustic façade inspection</strong></div>
+        <div><span>Milestone</span><strong>Final prototype · December 2026</strong></div>
       </div>
     </section>
 
-    <section class="case-section masonry-overview" aria-labelledby="role-title">
-      <figure class="masonry-payload">
-        <a href="../../assets/masonry-bot/payload-cad.jpg"><img src="../../assets/masonry-bot/payload-cad.jpg" alt="MORTAR payload CAD with suspension plate, wall-contact wheels, tapper, camera, and electronics enclosure" width="1267" height="1600" fetchpriority="high"></a>
-        <figcaption>The team's payload design at Architecture Review.</figcaption>
+    <section class="case-section mortar-product" aria-labelledby="role-title">
+      <figure class="mortar-product-photo">
+        <a href="../../assets/masonry-bot/mortar-rooftop-river.jpg"><img src="../../assets/masonry-bot/mortar-rooftop-river.jpg" alt="MORTAR installed on a rooftop above the river, with the city skyline behind its rail-mounted crane and suspended inspection payload" width="1500" height="2000" fetchpriority="high"></a>
+        <figcaption>MORTAR on the roof, with the river and surrounding buildings showing the scale of the inspection setting.</figcaption>
       </figure>
-      <div class="masonry-role">
-        <p class="section-label"><span>01</span> My contribution</p>
-        <h2 id="role-title">Cross-disciplinary engineering.</h2>
+      <div class="mortar-contribution">
+        <p class="section-label">My contribution</p>
+        <h2 id="role-title">Making the product work as one system.</h2>
         <ul>
-          <li><strong>Mechatronics architecture</strong>Designed the sensing, communications, and control paths between the robot, rooftop, and inspector.</li>
-          <li><strong>Solenoid tapper</strong>Originated the solenoid tapping concept and built the working prototype, including wiring, driver selection, and Arduino control.</li>
-          <li><strong>Mechanical integration</strong>Contributed to CAD and component integration with the mechanical subteam. The payload and enclosure CAD shown here reflects shared team work.</li>
+          <li><strong>Inspection software</strong>Built the browser interface for motion, live video, calibration, inspection maps, and photo/audio review and export.</li>
+          <li><strong>Motion &amp; electronics</strong>Integrated the two-Pi control system, Arduino controllers, stepper drives, and pulley feedback. Selected winch motor and power configurations and wired the sensing and actuation hardware.</li>
+          <li><strong>Solenoid tapper</strong>Originated the tapping concept and built the working prototype, then developed its control and recording workflow with the team.</li>
         </ul>
       </div>
     </section>
 
-    <section class="case-section masonry-tapper" aria-labelledby="tapper-title">
-      <div class="masonry-section-heading">
-        <div><p class="section-label"><span>02</span> My mechanism</p><h2 id="tapper-title">The solenoid tapper.</h2></div>
-        <p>I built and programmed an adjustable tapping prototype using an Arduino Nano and MOSFET driver. Iteration focuses on the strike, spring return, and mechanical isolation to keep actuator noise out of the acoustic recording.</p>
+    <section class="case-section mortar-launch" id="demo" aria-labelledby="demo-title">
+      <div class="mortar-heading">
+        <div><p class="section-label">The product in action</p><h2 id="demo-title">Final presentation demo.</h2></div>
+        <p>The rooftop carriage and winch position the robot for close-up images and tapping. Our goal is simpler setup, lower inspection cost, and less time spent by inspectors on the façade.</p>
       </div>
-      <div class="masonry-pair">
-        <figure>
-          <video controls muted playsinline preload="metadata" poster="../../assets/masonry-bot/tapper-bench-poster.jpg">
-            <source src="../../assets/masonry-bot/tapper-bench.mp4" type="video/mp4">
-            Your browser does not support embedded video.
-          </video>
-          <figcaption><strong>Working bench prototype</strong>Slow-motion footage of the strike and spring-return cycle.</figcaption>
-        </figure>
-        <figure>
-          <a href="../../assets/masonry-bot/tapper-cad.jpg"><img src="../../assets/masonry-bot/tapper-cad.jpg" alt="Exploded CAD view of the blue solenoid enclosure with cushioning, hammer tip, removable lid, and mounting feet" width="1078" height="1100" loading="lazy"></a>
-          <figcaption><strong>Tapper packaging</strong>A teammate modified this solenoid enclosure around my tapper concept.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="case-section masonry-architecture" aria-labelledby="architecture-title">
-      <div class="masonry-section-heading">
-        <div><p class="section-label"><span>03</span> System design</p><h2 id="architecture-title">Connecting the roof and robot.</h2></div>
-        <p>I designed a two-Pi architecture and proposed the wireless Ethernet bridge to carry video, audio, and commands without a long trailing data cable. I also worked with the outrigger team on winch-position sensing and remote-button relay control.</p>
-      </div>
-      <figure class="masonry-architecture-figure">
-        <a href="../../assets/masonry-bot/electrical-architecture.png"><img src="../../assets/masonry-bot/electrical-architecture.png" alt="Bishop's system architecture: inspector touchscreen and rooftop Raspberry Pi connect through a wireless bridge to the robot Pi, camera, microphone, tapper, and lighting; rooftop Arduino handles the encoder and winch remote relays" width="2400" height="1349" loading="lazy"></a>
-        <figcaption>My control and communications architecture. Click to view full size.</figcaption>
+      <figure class="mortar-demo">
+        <video controls playsinline preload="metadata" poster="../../assets/masonry-bot/mortar-demo-poster.jpg" aria-label="MORTAR final presentation demo with original audio">
+          <source src="../../assets/masonry-bot/mortar-presentation-demo.mp4" type="video/mp4">
+          Your browser does not support embedded video.
+        </video>
+        <figcaption><span>1:36 · Original presentation audio</span><a href="https://www.009connect.com/webcast">MIT 2.009 Product Prototype Launch · December 7, 2026</a></figcaption>
       </figure>
     </section>
 
-    <section class="case-section masonry-vision" aria-labelledby="vision-title">
-      <div class="masonry-section-heading">
-        <div><p class="section-label"><span>04</span> Sensing &amp; integration</p><h2 id="vision-title">A useful view, close to the wall.</h2></div>
-        <p>I defined camera and lighting requirements around a three-by-three brick view at a three-inch working distance, calculated the required coverage, and developed fisheye correction for the inspection imagery.</p>
+    <section class="case-section mortar-interface" aria-labelledby="interface-title">
+      <div class="mortar-heading">
+        <div><p class="section-label">Inspection software</p><h2 id="interface-title">Controls, camera, and every tap on the map.</h2></div>
+        <p>I turned the team's workflow sketches into an operating interface, connecting the hardware to guided setup, known-good baseline calibration, automatic and manual inspection, and detailed investigation of selected areas.</p>
       </div>
-      <div class="masonry-vision-pair">
-        <figure><a href="../../assets/masonry-bot/camera-fisheye.jpg"><img src="../../assets/masonry-bot/camera-fisheye.jpg" alt="Original fisheye inspection-camera image of a brick wall and tape measure" width="1524" height="1150" loading="lazy"></a><figcaption><strong>Original camera view</strong>Wide coverage at a short standoff.</figcaption></figure>
-        <figure><a href="../../assets/masonry-bot/camera-corrected.jpg"><img src="../../assets/masonry-bot/camera-corrected.jpg" alt="The same brick inspection image after mathematical fisheye correction" width="1493" height="1119" loading="lazy"></a><figcaption><strong>After fisheye correction</strong>Remapped for a more readable inspection view.</figcaption></figure>
+      <figure class="mortar-ui-figure">
+        <a href="../../assets/masonry-bot/inspection-interface.jpg"><img src="../../assets/masonry-bot/inspection-interface.jpg" alt="MORTAR's final browser interface showing live camera imagery, a tap similarity result, and an inspection map with linked photo and audio captures" width="1920" height="1084" loading="lazy"></a>
+        <figcaption>The final demonstration interface. Each mapped capture links its position, image, and tap recording.</figcaption>
+      </figure>
+      <dl class="mortar-software-features">
+        <div><dt>Plan &amp; calibrate</dt><dd>Set a starting corner, choose tap spacing, and record a known-good reference.</dd></div>
+        <div><dt>Inspect &amp; investigate</dt><dd>Coordinate motion and three-tap recordings, with manual control and finer investigation workflows.</dd></div>
+        <div><dt>Review &amp; export</dt><dd>Reopen linked photos and audio, resume saved inspections, and export maps and reports.</dd></div>
+      </dl>
+    </section>
+
+    <section class="case-section mortar-integration" aria-labelledby="integration-title">
+      <div class="mortar-heading">
+        <div><p class="section-label">Mechatronics</p><h2 id="integration-title">Motion, sensing, and communication.</h2></div>
+        <p>I carried the system from early remote-button control into stepper-based motion, working through motor selection, torque–speed tradeoffs, power distribution, wiring, and integrated testing.</p>
       </div>
-      <details class="masonry-cad-details">
-        <summary>More CAD &amp; integration details</summary>
-        <p>These shared team CAD views show the payload and electronics packaging. My integration work considers component clearances, mounting, service access, and design for manufacturing alongside the mechanical subteam.</p>
-        <div class="masonry-cad-grid">
-          <figure><a href="../../assets/masonry-bot/payload-exploded.jpg"><img src="../../assets/masonry-bot/payload-exploded.jpg" alt="Exploded team CAD showing the payload frame, wall-contact wheels, tapper, and electronics" width="1600" height="1027" loading="lazy"></a><figcaption>Payload assembly and component interfaces.</figcaption></figure>
-          <figure><a href="../../assets/masonry-bot/electronics-enclosure-cad.jpg"><img src="../../assets/masonry-bot/electronics-enclosure-cad.jpg" alt="Exploded team CAD view of the payload electronics enclosure and internal component mounting" width="352" height="607" loading="lazy"></a><figcaption>Electronics enclosure and internal packaging.</figcaption></figure>
+      <div class="mortar-integration-grid">
+        <figure class="mortar-rig-photo"><a href="../../assets/masonry-bot/motion-integration.jpg"><img src="../../assets/masonry-bot/motion-integration.jpg" alt="The MORTAR rooftop test rig with rail drive, winch, wiring, and suspension hardware during integration" width="1200" height="1600" loading="lazy"></a><figcaption>Integrating the carriage, winch, and control hardware on the test rig.</figcaption></figure>
+        <div class="mortar-control-flow" aria-label="Control system overview">
+          <div><h3>Inspector's browser</h3><p>Live video, route controls, calibration, and inspection evidence.</p></div>
+          <div><h3>Rooftop Raspberry Pi</h3><p>Motion coordination through Arduino controllers and stepper drivers, with separate pulley feedback for cable travel.</p></div>
+          <p class="mortar-data-link">Wireless Ethernet bridge · Video, audio &amp; commands</p>
+          <div><h3>Payload Raspberry Pi</h3><p>Camera, microphone, lighting, solenoid driver, and linear-actuator control for tap-head positioning.</p></div>
+        </div>
+      </div>
+      <details class="masonry-cad-details mortar-development">
+        <summary>Early tapper prototype &amp; team CAD</summary>
+        <p>I proposed and prototyped the solenoid tapper, including its driver, wiring, and Arduino control. A teammate modified the enclosure shown here; the overall chassis and packaging were shared team work.</p>
+        <div class="masonry-pair">
+          <figure><video controls muted playsinline preload="none" poster="../../assets/masonry-bot/tapper-bench-poster.jpg"><source src="../../assets/masonry-bot/tapper-bench.mp4" type="video/mp4"></video><figcaption>Early bench prototype, shown in slow motion.</figcaption></figure>
+          <figure><a href="../../assets/masonry-bot/tapper-cad.jpg"><img src="../../assets/masonry-bot/tapper-cad.jpg" alt="The solenoid enclosure modified by a teammate around Bishop's tapping concept" width="1078" height="1100" loading="lazy"></a><figcaption>Team enclosure development around my tapper concept.</figcaption></figure>
         </div>
       </details>
-      <p class="masonry-current"><strong>Current work:</strong> refining the tapper, mechanical packaging, and sensing/control integration as the robot develops.</p>
+      <details class="masonry-cad-details mortar-complete-view">
+        <summary>Complete system close-up</summary>
+        <figure><a href="../../assets/masonry-bot/mortar-final-product.jpg"><img src="../../assets/masonry-bot/mortar-final-product.jpg" alt="A closer view of the final MORTAR rail, crane, and suspended inspection payload on a brick façade" width="1800" height="1710" loading="lazy"></a><figcaption>The complete system from our final product sheet.</figcaption></figure>
+      </details>
+      <a class="mortar-product-sheet" href="../../assets/masonry-bot/MORTAR-Product-Sheet.pdf">View the team's final product sheet (PDF)</a>
     </section>
-    <nav class="detail-next" aria-label="Project navigation"><a href="../../#engineering">All engineering projects</a><a href="../robot-dog/">Next: Mini Bish Bot →</a></nav>
+    <nav class="detail-next" aria-label="Project navigation"><a href="../../#engineering">All engineering projects</a><a href="../robot-dog/">Next: Mini Bish Bot</a></nav>
   </main>
 </body>
 </html>
